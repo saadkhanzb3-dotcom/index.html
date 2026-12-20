@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore unforgettable destinations with Saad Travels. Plan your next journey with confidence.">
+  <title>Saad Travels | Discover More</title>
+  <style>
+    :root{--navy:#102a43;--blue:#176b87;--teal:#2a9d8f;--gold:#f4b942;--ink:#243b53;--muted:#627d98;--light:#f4f8fb;--white:#fff}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+    a{text-decoration:none;color:inherit}
+    .container{width:min(1120px,92%);margin:auto}
+    header{position:absolute;top:0;left:0;width:100%;z-index:5;color:#fff}
+    .nav{height:82px;display:flex;align-items:center;justify-content:space-between}
+    .brand{font-size:1.45rem;font-weight:800;letter-spacing:.3px}.brand span{color:var(--gold)}
+    nav{display:flex;gap:28px;align-items:center;font-size:.94rem;font-weight:600}
+    nav a:hover{color:var(--gold)}
+    .nav-cta{background:var(--gold);color:var(--navy);padding:10px 17px;border-radius:25px}
+    .hero{min-height:680px;display:flex;align-items:center;color:#fff;background:linear-gradient(90deg,rgba(8,28,46,.82),rgba(8,28,46,.28)),url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=2000&q=85') center/cover}
+    .hero-content{padding-top:70px;max-width:690px}
+    .eyebrow{color:var(--gold);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.78rem}
+    h1{font-size:clamp(2.7rem,6vw,5rem);line-height:1.08;margin:17px 0 20px}
+    .hero p{font-size:1.12rem;color:#e8f1f7;max-width:570px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-block;padding:13px 22px;border-radius:28px;font-weight:700;border:2px solid transparent;transition:.2s}
+    .btn-primary{background:var(--gold);color:var(--navy)}.btn-primary:hover{background:#ffd16a;transform:translateY(-2px)}
+    .btn-outline{border-color:#fff;color:#fff}.btn-outline:hover{background:#fff;color:var(--navy)}
+    section{padding:82px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 40px}
+    .section-head h2{font-size:2.25rem;color:var(--navy);margin:8px 0}
+    .section-head p{color:var(--muted)}
+    .destinations{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .destination{border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 10px 30px rgba(16,42,67,.1);transition:.25s}
+    .destination:hover{transform:translateY(-6px)}
+    .destination img{width:100%;height:220px;object-fit:cover;display:block}
+    .destination-body{padding:20px}.destination h3{color:var(--navy);font-size:1.2rem}.destination p{color:var(--muted);font-size:.93rem;margin-top:7px}
+    .tag{display:inline-block;margin-top:13px;color:var(--blue);font-size:.82rem;font-weight:700}
+    .why{background:var(--light)}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .feature{background:#fff;padding:27px;border-radius:14px;border:1px solid #e6eef4}
+    .feature-icon{font-size:1.8rem}.feature h3{margin:10px 0 6px;color:var(--navy)}.feature p{color:var(--muted);font-size:.94rem}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+    .about-grid img{width:100%;height:390px;object-fit:cover;border-radius:18px}
+    .about-copy h2{font-size:2.25rem;color:var(--navy);line-height:1.2;margin:10px 0 16px}.about-copy p{color:var(--muted);margin-bottom:14px}
+    .contact{background:var(--navy);color:#fff}
+    .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:45px;align-items:start}
+    .contact h2{font-size:2.3rem;margin:8px 0 14px}.contact-intro{color:#c8d7e4}
+    .contact-details{margin-top:28px;display:grid;gap:15px}.contact-details a{color:#fff}.contact-details strong{color:var(--gold);display:block;font-size:.78rem;letter-spacing:1px;text-transform:uppercase}
+    form{background:#fff;color:var(--ink);padding:27px;border-radius:16px;display:grid;gap:13px}
+    label{font-size:.85rem;font-weight:700;color:var(--navy)}
+    input,select,textarea{width:100%;margin-top:5px;padding:12px 13px;border:1px solid #d7e2eb;border-radius:8px;font:inherit;color:var(--ink);background:#fff}
+    textarea{min-height:100px;resize:vertical}
+    form button{border:0;cursor:pointer;font:inherit;margin-top:4px}
+    .form-note{font-size:.78rem;color:var(--muted)}
+    footer{background:#0b2033;color:#b9c9d6;padding:23px 0;text-align:center;font-size:.87rem}
+    footer strong{color:#fff}
+    @media(max-width:800px){nav{gap:14px}.destinations,.features{grid-template-columns:1fr 1fr}.about-grid,.contact-grid{grid-template-columns:1fr}.about-grid img{height:300px}}
+    @media(max-width:560px){.nav{height:auto;padding:18px 0;align-items:flex-start;gap:14px;flex-direction:column}nav{width:100%;flex-wrap:wrap;gap:12px;font-size:.83rem}.hero{min-height:650px}.destinations,.features{grid-template-columns:1fr}section{padding:64px 0}.section-head h2,.about-copy h2,.contact h2{font-size:1.9rem}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="#home">SAAD<span> TRAVELS</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#destinations">Destinations</a><a href="#about">About</a><a href="#contact">Contact</a>
+      <a class="nav-cta" href="#contact">Plan a Trip</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="container hero-content">
+      <div class="eyebrow">Your journey starts here</div>
+      <h1>Discover the world.<br>Make memories.</h1>
+      <p>From peaceful mountain escapes to beautiful city adventures, let us help you plan a journey worth remembering.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#destinations">Explore Destinations</a>
+        <a class="btn btn-outline" href="#contact">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="destinations">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Find your next escape</div>
+        <h2>Popular Destinations</h2>
+        <p>Explore inspiring places and start planning your next adventure.</p>
+      </div>
+      <div class="destinations">
+        <article class="destination">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80" alt="Snow-covered mountains">
+          <div class="destination-body"><h3>Northern Pakistan</h3><p>Experience mountain views, fresh air and unforgettable natural beauty.</p><span class="tag">Nature & Adventure</span></div>
+        </article>
+        <article class="destination">
+          <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=80" alt="Dubai skyline at night">
+          <div class="destination-body"><h3>Dubai</h3><p>Enjoy modern attractions, vibrant shopping and remarkable architecture.</p><span class="tag">City & Lifestyle</span></div>
+        </article>
+        <article class="destination">
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=80" alt="Lake surrounded by mountains">
+          <div class="destination-body"><h3>Scenic Getaways</h3><p>Take a break and discover relaxing landscapes and peaceful retreats.</p><span class="tag">Relax & Explore</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="why">
+    <div class="container">
+      <div class="section-head"><div class="eyebrow">Travel with confidence</div><h2>Why Choose Saad Travels?</h2><p>Thoughtful planning and helpful support to make your travel experience smoother.</p></div>
+      <div class="features">
+        <div class="feature"><div class="feature-icon">🧭</div><h3>Trip Planning</h3><p>Get help organizing a trip that matches your interests and schedule.</p></div>
+        <div class="feature"><div class="feature-icon">🌍</div><h3>Destination Ideas</h3><p>Discover exciting places and ideas for your next holiday or adventure.</p></div>
+        <div class="feature"><div class="feature-icon">🤝</div><h3>Friendly Support</h3><p>Reach out with your questions and receive personal assistance with your enquiry.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container about-grid">
+      <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1100&q=85" alt="Travel planning with a map and passport">
+      <div class="about-copy">
+        <div class="eyebrow">About our agency</div>
+        <h2>Every great journey begins with a plan.</h2>
+        <p>Saad Travels is a travel agency concept focused on helping people explore destinations and plan memorable experiences.</p>
+        <p>Whether you are dreaming of a relaxing holiday or an exciting adventure, get in touch and let’s discuss your travel plans.</p>
+        <a class="btn btn-primary" href="#contact">Start Planning</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container contact-grid">
+      <div>
+        <div class="eyebrow">Let's talk travel</div>
+        <h2>Plan your next adventure.</h2>
+        <p class="contact-intro">Share a few details about your trip. Your enquiry will open in WhatsApp so you can send it directly.</p>
+        <div class="contact-details">
+          <div><strong>Contact Person</strong>Muhammad Saad</div>
+          <div><strong>WhatsApp</strong><a href="https://wa.me/923703707950" target="_blank" rel="noopener">+92 370 3707950</a></div>
+          <div><strong>Email</strong><a href="mailto:saadkhanzb3@gmail.com">saadkhanzb3@gmail.com</a></div>
+        </div>
+      </div>
+      <form id="travelForm">
+        <label>Full Name<input id="name" type="text" placeholder="Enter your name" required></label>
+        <label>Destination<input id="destination" type="text" placeholder="Where would you like to go?" required></label>
+        <label>Travel Type
+          <select id="type"><option>Family trip</option><option>Adventure trip</option><option>Solo travel</option><option>Couple trip</option><option>Business travel</option></select>
+        </label>
+        <label>Message<textarea id="message" placeholder="Tell us about your travel plans..."></textarea></label>
+        <button class="btn btn-primary" type="submit">Send Enquiry on WhatsApp</button>
+        <p class="form-note">This form opens WhatsApp with your enquiry. No information is stored on this website.</p>
+      </form>
+    </div>
+  </section>
+</main>
+<footer><div class="container">© 2026 <strong>Saad Travels</strong>. Designed for journeys worth remembering.</div></footer>
+<script>
+  document.getElementById('travelForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const name = document.getElementById('name').value.trim();
+    const destination = document.getElementById('destination').value.trim();
+    const type = document.getElementById('type').value;
+    const message = document.getElementById('message').value.trim();
+    const text = `Hello Saad Travels!%0AName: ${encodeURIComponent(name)}%0ADestination: ${encodeURIComponent(destination)}%0ATravel type: ${encodeURIComponent(type)}%0AMessage: ${encodeURIComponent(message)}`;
+    window.open('https://wa.me/923703707950?text=' + text, '_blank', 'noopener');
+  });
+</script>
+</body>
+</html>
